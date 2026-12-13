@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New Kachchh Carrier | Website previews</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#141414">
+<link rel="icon" href="site/assets/nkc-icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0}
+  body{min-height:100vh;background:#0B0B0B;color:#F2F2EC;font:16px/1.55 Inter,system-ui,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:48px 20px}
+  .logo{height:44px;margin-bottom:36px}
+  h1{font:800 clamp(30px,5vw,46px)/1.05 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.01em;text-align:center}
+  h1 span{color:#FFC400}
+  p.sub{color:#B8B8B1;text-align:center;margin:12px 0 40px;max-width:520px}
+  .grid{display:grid;grid-template-columns:repeat(2,minmax(0,340px));gap:20px}
+  a.card{display:block;text-decoration:none;color:inherit;background:#161615;border:1px solid #2A2A28;border-radius:14px;padding:28px 26px;transition:transform .25s,border-color .25s,box-shadow .25s;position:relative;overflow:hidden}
+  a.card::before{content:"";position:absolute;inset:0 0 auto;height:4px;background:repeating-linear-gradient(90deg,#FFC400 0 26px,transparent 26px 40px)}
+  a.card:hover,a.card:focus-visible{transform:translateY(-4px);border-color:#FFC400;box-shadow:0 18px 40px rgba(255,196,0,.12);outline:none}
+  .tag{font:700 13px "Barlow Condensed",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#FFC400}
+  h2{font:800 30px/1.1 "Barlow Condensed",sans-serif;text-transform:uppercase;margin:8px 0 10px}
+  .card p{color:#B8B8B1;font-size:15px}
+  .go{display:inline-block;margin-top:18px;font-weight:600;color:#FFC400}
+  a.card:hover .go{text-decoration:underline}
+  footer{margin-top:44px;color:#6E6E68;font-size:13px;text-align:center}
+  @media (max-width:700px){.grid{grid-template-columns:1fr;width:100%;max-width:420px}}
+</style>
+</head>
+<body>
+  <img class="logo" src="site/assets/nkc-header-dark.svg" alt="New Kachchh Carrier">
+  <h1>Two designs. <span>One road.</span></h1>
+  <p class="sub">Website previews for New Kachchh Carrier, Narol, Ahmedabad. Pick a version to open it.</p>
+  <div class="grid">
+    <a class="card" href="site/">
+      <div class="tag">Version 1</div>
+      <h2>Classic</h2>
+      <p>Black and highway yellow. Clean and fast, with a Gujarat route map, services, quality process, registrations and a contact page.</p>
+      <span class="go">Open classic site &rarr;</span>
+    </a>
+    <a class="card" href="site-future/">
+      <div class="tag">Version 2</div>
+      <h2>Futuristic</h2>
+      <p>Animated night highway, 3D route map of Kachchh, scroll effects and a dark/light theme switch.</p>
+      <span class="go">Open futuristic site &rarr;</span>
+    </a>
+  </div>
+  <footer>New Kachchh Carrier &middot; Sister concern: Jadhani Roadlines</footer>
+</body>
+</html>

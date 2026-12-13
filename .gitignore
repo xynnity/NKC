@@ -3,4 +3,6 @@
 !/site/
 !/site-future/
 !/README.md
+!/index.html
+!/.nojekyll
 !/.gitignore
