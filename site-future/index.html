@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New Kachchh Carrier | Ahmedabad → Kachchh Freight Corridor</title>
+<meta name="description" content="New Kachchh Carrier, Narol, Ahmedabad: dedicated full truck loads to Bhuj, Anjar, Gandhidham, Mundra, Mandvi and all over Kachchh, plus trucks on lease.">
+<meta name="theme-color" content="#070707">
+<script>try{var nt=localStorage.getItem("nkc-theme");if(nt==="light"){document.documentElement.dataset.theme="light";document.querySelector('meta[name="theme-color"]').content="#F4F3EC";}}catch(e){}</script>
+<link rel="icon" href="assets/nkc-icon.svg" type="image/svg+xml">
+<meta property="og:title" content="New Kachchh Carrier | Ahmedabad → Kachchh">
+<meta property="og:description" content="Full load. Every day. Every town. Daily full truck loads from Narol, Ahmedabad to Kachchh, and trucks on lease.">
+<!-- og:image must be an absolute URL (https://yourdomain/assets/og.png) once the site is live -->
+<meta property="og:image" content="assets/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;500;700;900&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/future.css?v=10">
+</head>
+<body class="is-loading">
+
+<!-- ================= BOOT SEQUENCE ================= -->
+<div class="boot" id="boot" aria-hidden="true">
+  <div class="boot-shutter top"></div><div class="boot-shutter bot"></div>
+  <div class="boot-core">
+    <img class="boot-logo" data-logo src="assets/nkc-header-dark.svg" alt=""><script>if(document.documentElement.dataset.theme==="light")document.querySelector(".boot-logo").src="assets/nkc-header-light.svg";</script>
+    <div class="boot-bar"><i id="bootBar"></i></div>
+    <div class="boot-meta"><span id="bootLine">INITIALISING ROUTE GRID</span><b id="bootPct">000</b></div>
+  </div>
+</div>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><i class="c-dot"></i><i class="c-ring"></i></div>
+<div class="warp" id="warp" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<!-- ================= HEADER ================= -->
+<header class="hdr" id="hdr">
+  <a class="brand" href="#top" aria-label="New Kachchh Carrier home"><img data-logo src="assets/nkc-header-dark.svg" alt="New Kachchh Carrier"></a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="#corridor" data-scramble>Routes</a>
+    <a href="#services" data-scramble>Services</a>
+    <a href="#protocol" data-scramble>Quality</a>
+    <a href="#credentials" data-scramble>Credentials</a>
+    <a href="#crew" data-scramble>About</a>
+  </nav>
+  <div class="hdr-r">
+    <span class="clock mono" aria-hidden="true"><i class="live"></i>IST <b id="clock">--:--:--</b></span>
+    <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch to light theme" title="Switch theme">
+      <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+    </button>
+    <a class="btn btn-y magnetic" href="#dispatch"><span>Get a Quote</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
+  </div>
+  <div class="hdr-progress"><i id="progress"></i></div>
+</header>
+
+<main id="top">
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="hero">
+  <canvas id="warpField" aria-hidden="true"></canvas>
+  <div class="hero-vignette" aria-hidden="true"></div>
+  <div class="hud hud-tl mono" aria-hidden="true"><span>NAROL HUB</span><b>23.0225°N · 72.5714°E</b></div>
+  <div class="hud hud-tr mono" aria-hidden="true"><span>CORRIDOR</span><b>AMD ▸ KUTCH</b></div>
+  <div class="hud hud-bl mono" aria-hidden="true"><span>STATUS</span><b class="blink-dot">DISPATCHING DAILY</b></div>
+  <div class="hud hud-br mono" aria-hidden="true"><span>THROTTLE</span><b><em id="speed">000</em> %</b></div>
+
+  <div class="hero-in">
+    <p class="kicker mono"><i></i>Ahmedabad → Kachchh freight corridor</p>
+    <h1 class="mega" aria-label="Full load. Every day. Every town.">
+      <span class="line"><span class="scr" data-text="FULL LOAD.">FULL LOAD.</span></span>
+      <span class="line"><span class="scr" data-text="EVERY DAY.">EVERY DAY.</span></span>
+      <span class="line y"><span class="scr" data-text="EVERY TOWN.">EVERY TOWN.</span></span>
+    </h1>
+    <p class="lead">Dedicated full truck loads from Narol, Ahmedabad to Bhuj, Anjar, Gandhidham, Mundra, Mandvi and every corner of Kachchh. All over India on request. Trucks on lease for your own operations.</p>
+    <div class="ctas">
+      <a class="btn btn-y magnetic" href="#dispatch"><span>Get a Quote</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn-ghost magnetic js-wa" href="#" data-msg="Hello New Kachchh Carrier, I need a truck from Ahmedabad."><span>WhatsApp Us</span></a>
+    </div>
+  </div>
+  <a class="scroll-cue mono" href="#ticker" aria-label="Scroll down"><span>SCROLL</span><i></i></a>
+</section>
+
+<!-- ================= TICKER ================= -->
+<div class="ticker" id="ticker" aria-hidden="true">
+  <div class="ticker-track" id="tickerTrack">
+    <span>BHUJ</span><em>◆</em><span>ANJAR</span><em>◆</em><span>GANDHIDHAM</span><em>◆</em><span>MUNDRA</span><em>◆</em><span>MANDVI</span><em>◆</em><span>BHACHAU</span><em>◆</em><span class="o">ALL OVER INDIA</span><em>◆</em><span>TRUCKS ON LEASE</span><em>◆</em>
+  </div>
+</div>
+
+<!-- ================= CORRIDOR (MAP) ================= -->
+<section class="sec corridor" id="corridor">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="tag mono"><b>01</b> / Route corridor</p>
+      <h2 class="split">Six towns. One direct run each.</h2>
+    </header>
+    <div class="holo">
+      <div class="holo-stage">
+        <canvas id="holoMap" role="img" aria-label="3D map of Gujarat with daily truck routes from Ahmedabad to Bhachau, Gandhidham, Anjar, Bhuj, Mundra and Mandvi"></canvas>
+        <div class="holo-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <p class="holo-hint mono" aria-hidden="true">DRAG TO ORBIT · TAP A BEACON</p>
+      </div>
+      <aside class="holo-panel" aria-live="polite">
+        <p class="mono dim">ORIGIN ▸ NAROL, AHMEDABAD</p>
+        <h3 id="tName">Bhuj</h3>
+        <div class="readout">
+          <div><span class="mono dim">DISTANCE</span><b><em id="tKm">335</em> km</b></div>
+          <div><span class="mono dim">LOAD</span><b>Full truck</b></div>
+          <div><span class="mono dim">DEPARTS</span><b>Daily</b></div>
+          <div><span class="mono dim">TRANSHIP</span><b>None</b></div>
+        </div>
+        <a class="btn btn-y magnetic" id="tBook" href="#" target="_blank" rel="noopener"><span>Book this route</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <div class="towns" id="towns" role="group" aria-label="Choose a town"></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section class="sec services" id="services">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="tag mono"><b>02</b> / Services</p>
+      <h2 class="split">Two ways we move your business.</h2>
+    </header>
+    <div class="svc-grid">
+      <article class="svc tilt" data-tilt>
+        <div class="svc-border" aria-hidden="true"></div>
+        <div class="svc-in">
+          <p class="mono y">SERVICE_01</p>
+          <h3>Full Load Goods Delivery</h3>
+          <p>One truck, one customer, one direct run. Loaded in Ahmedabad and driven straight to the destination: no transhipment, no shared space.</p>
+          <ul class="chips"><li>Bhuj</li><li>Anjar</li><li>Gandhidham</li><li>Mundra</li><li>Mandvi</li><li>Bhachau</li><li>All over India</li></ul>
+          <a class="btn btn-y magnetic" href="#dispatch" data-service="full"><span>Get a full-load quote</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="svc-road" aria-hidden="true"><img src="assets/truck.svg" alt=""></div>
+      </article>
+      <article class="svc tilt lease" data-tilt>
+        <div class="svc-border" aria-hidden="true"></div>
+        <div class="svc-in">
+          <p class="mono y">SERVICE_02</p>
+          <h3>Truck on Lease</h3>
+          <p>Need trucks for your own operations? Take ours on lease. You pay a fixed rent for the vehicle and run it on your own terms.</p>
+          <div class="ledger">
+            <div><p class="mono dim">WE PROVIDE</p><ul><li>The truck (machine)</li><li>On a rental basis</li><li>Clear lease terms</li></ul></div>
+            <div class="pay"><p class="mono y">RENTER BEARS</p><ul><li>Fuel</li><li>Maintenance</li><li>Tolls</li><li>All other expenses</li></ul></div>
+          </div>
+          <a class="btn btn-ghost magnetic" href="#dispatch" data-service="lease"><span>Enquire about lease</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+    </div>
+    <div class="stats">
+      <div><b class="count" data-to="6">0</b><b>+</b><span class="mono">KACHCHH TOWNS</span></div>
+      <div><b class="count" data-to="390">0</b><b> km</b><span class="mono">LONGEST DAILY RUN</span></div>
+      <div><b>Daily</b><span class="mono">DEPARTURES FROM NAROL</span></div>
+      <div><b>∞</b><span class="mono">PAN-INDIA ON REQUEST</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROTOCOL (pinned horizontal) ================= -->
+<section class="protocol" id="protocol">
+  <div class="pin">
+    <div class="wrap pin-head">
+      <header class="sec-head">
+        <p class="tag mono"><b>03</b> / Quality protocol</p>
+        <h2 class="split">Six checkpoints on every trip.</h2>
+      </header>
+      <div class="lane" aria-hidden="true"><i class="lane-fill" id="laneFill"></i><img class="lane-truck" id="laneTruck" src="assets/truck.svg" alt=""></div>
+    </div>
+    <div class="track" id="track">
+      <article class="step"><b class="no">01</b><h3>Booking</h3><p>Load, route and date confirmed with a clear quote.</p><span class="mono">CHK_01 · CONFIRMED</span></article>
+      <article class="step"><b class="no">02</b><h3>Vehicle Check</h3><p>Truck, tyres and tarpaulin inspected before dispatch.</p><span class="mono">CHK_02 · INSPECTED</span></article>
+      <article class="step"><b class="no">03</b><h3>Safe Loading</h3><p>Goods stacked, secured and covered properly.</p><span class="mono">CHK_03 · SECURED</span></article>
+      <article class="step"><b class="no">04</b><h3>Documentation</h3><p>LR, invoice and e-way bill in order before departure.</p><span class="mono">CHK_04 · CLEARED</span></article>
+      <article class="step"><b class="no">05</b><h3>Transit Updates</h3><p>Progress updates on call and WhatsApp.</p><span class="mono">CHK_05 · TRACKING</span></article>
+      <article class="step"><b class="no">06</b><h3>Delivery</h3><p>Unloaded at destination with proof of delivery.</p><span class="mono">CHK_06 · DELIVERED</span></article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CREDENTIALS ================= -->
+<section class="sec creds" id="credentials">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="tag mono"><b>04</b> / Registrations</p>
+      <h2 class="split">Registered. Recognised. On record.</h2>
+    </header>
+    <div class="cards">
+      <article class="flip" tabindex="0">
+        <div class="face front"><span class="seal">GST</span><h3>GST Registration</h3><p>Goods &amp; Services Tax, Govt. of India</p><i class="scan" aria-hidden="true"></i></div>
+        <div class="face back"><p class="mono y">GSTIN</p><p class="tbd mono">TO BE ADDED</p><p>Registered taxpayer for transport services.</p></div>
+      </article>
+      <article class="flip" tabindex="0">
+        <div class="face front"><span class="seal">AMTA</span><h3>Life-time Member</h3><p>Ahmedabad Motor Transport Association</p><i class="scan" aria-hidden="true"></i></div>
+        <div class="face back"><p class="mono y">MEMBERSHIP</p><p class="tbd mono">LIFE-TIME</p><p>Member of Ahmedabad's transport trade body.</p></div>
+      </article>
+      <article class="flip" tabindex="0">
+        <div class="face front"><span class="seal">MSME</span><h3>Udyam Registration</h3><p>Ministry of MSME, Govt. of India</p><i class="scan" aria-hidden="true"></i></div>
+        <div class="face back"><p class="mono y">UDYAM NO.</p><p class="tbd mono">TO BE ADDED</p><p>Registered micro, small &amp; medium enterprise.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CREW ================= -->
+<section class="sec crew" id="crew">
+  <div class="wrap">
+    <p class="tag mono"><b>05</b> / The people behind every trip</p>
+    <p class="statement" id="statement">Run from Narol, Ahmedabad by Samsuddin, transport contractor and commission agent, moving full loads into Kachchh and across India, on a route the business pioneered.</p>
+    <div class="crew-row">
+      <div class="crew-card"><span class="mono dim">PROPRIETOR</span><b>Samsuddin</b></div>
+      <div class="crew-card"><span class="mono dim">PIONEER</span><b>Name to be added</b></div>
+      <div class="crew-card"><span class="mono dim">SISTER CONCERN</span><b>Jadhani Roadlines</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DISPATCH (contact) ================= -->
+<section class="sec dispatch" id="dispatch">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="tag mono"><b>06</b> / Dispatch</p>
+      <h2 class="split">Got a load for Kachchh?</h2>
+    </header>
+    <div class="dispatch-grid">
+      <form class="term" id="enquiry" novalidate>
+        <div class="term-bar"><i></i><i></i><i></i><span class="mono">nkc@dispatch: ~/new_enquiry</span></div>
+        <div class="term-body">
+          <p class="mono dim">&gt; select service</p>
+          <div class="seg" role="radiogroup" aria-label="Service">
+            <label><input type="radio" name="service" value="Full Load Delivery" checked><span>[ FULL LOAD ]</span></label>
+            <label><input type="radio" name="service" value="Truck on Lease"><span>[ TRUCK ON LEASE ]</span></label>
+          </div>
+          <div class="fields">
+            <label class="f"><span class="mono">&gt; name*</span><input name="name" autocomplete="name" required></label>
+            <label class="f"><span class="mono">&gt; phone*</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required></label>
+            <label class="f"><span class="mono" data-k="from">&gt; from</span><input name="from" value="Ahmedabad"></label>
+            <label class="f"><span class="mono" data-k="to">&gt; to</span><input name="to" list="townList" placeholder="Bhuj"></label>
+            <label class="f"><span class="mono" data-k="goods">&gt; load</span><input name="goods" placeholder="20 tonnes, steel pipes"></label>
+            <label class="f"><span class="mono" data-k="date">&gt; date</span><input name="date" type="date"></label>
+            <label class="f full"><span class="mono">&gt; notes</span><textarea name="msg" rows="2" placeholder="Pickup address, special handling…"></textarea></label>
+          </div>
+          <datalist id="townList"><option value="Bhuj"><option value="Anjar"><option value="Gandhidham"><option value="Mundra"><option value="Mandvi"><option value="Bhachau"></datalist>
+          <p class="err mono" id="formErr" role="alert"></p>
+          <div class="send">
+            <button type="button" class="btn btn-y" data-via="wa"><span>Transmit via WhatsApp</span></button>
+            <button type="button" class="btn btn-ghost" data-via="email"><span>Send by email</span></button>
+          </div>
+          <div class="tx" id="tx" aria-hidden="true"><i></i><span class="mono">TRANSMITTING…</span></div>
+        </div>
+      </form>
+      <div class="channels">
+        <a class="ch magnetic js-wa" href="#" data-msg="Hello New Kachchh Carrier, I have an enquiry."><span class="mono dim">WHATSAPP</span><b>+91 98241 62888</b></a>
+        <a class="ch magnetic" href="tel:+919824162888"><span class="mono dim">CALL</span><b>98241 62888 · 98240 90088</b></a>
+        <a class="ch magnetic" href="mailto:samsujadhani888@gmail.com"><span class="mono dim">EMAIL</span><b>samsujadhani888@gmail.com</b></a>
+        <a class="ch magnetic" href="https://www.google.com/maps/search/?api=1&amp;query=Swaminarayan+Plaza-1+Narol+Circle+Ahmedabad" target="_blank" rel="noopener"><span class="mono dim">HEAD OFFICE</span><b>116, First Floor, Swaminarayan Plaza-1, Nr. Gokulesh Petrol Pump, Narol Circle, Narol, Ahmedabad</b></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="foot">
+  <div class="foot-giant" aria-hidden="true"><span id="giant">NEW KACHCHH CARRIER</span></div>
+  <div class="wrap foot-row">
+    <span>© <span id="yr"></span> New Kachchh Carrier · Transport Contractor &amp; Commission Agent</span>
+    <span class="mono dim">SISTER CONCERN: JADHANI ROADLINES</span>
+  </div>
+</footer>
+
+<a class="wa-float js-wa" href="#" data-msg="Hello New Kachchh Carrier, I have an enquiry." aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32" fill="currentColor"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.2 1.3 3.4c.2.2 2.3 3.5 5.6 4.9 2.1.9 2.9 1 4 .8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a>
+
+<script src="js/geo.js?v=10"></script>
+<script src="js/future.js?v=10"></script>
+<script src="js/holomap.js?v=10"></script>
+</body>
+</html>
